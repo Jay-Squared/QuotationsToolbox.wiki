@@ -2,6 +2,8 @@
 
 Dieses AddOn bietet ein paar Funktionen, welches innerhalb Citavis das Zusammenspiel von Wissenselementen und PDF-Dateien, sowie die Weiterverwendung von Arbeit mit PDF-Dateien außerhalb Citavis, erleichtern soll. Insbesondere lassen sich externe PDF-Annotationen automatisch in Citavi-Annotationen und Wissenselemente umwandeln, es lassen sich Wissenselemente als PDF-Annotationen mit Inhalt exportieren, und Annotationen und Wissenselemente lassen sich nachträglich verbinden. Der Fokus liegt dabei derzeit auf direkten Zitaten und Kommentaren.
 
+Das AddOn ist in einem frühen Stadium. Soweit ersichtlich funktioniert es relativ zuverlässig, wenn das Einsatzszenarion "ein Titel, ein PDF-Anhang, PDF-Anhang hat nur Highlights, keine andere Annotationen". In anderen Fällen kann es kommentarlos die Funktion verweigern, oder PDF-Annotationen, welche keine Highlights eines Textes sind, können verloren gehen. In dem Fall kann gerne ein Bug-Report als Issue übermittelt werden. Letztenendes ist das aber ein AddOn, welches ich entwickelt habe, um mir meine Arbeit zu erleichtern. Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wie GitHub funktioniert.
+
 # Installation
 
 Zur Installation des AddOns muss die Datei "QuotationsToolbox.dll" in den "AddOns"-Unterordner des Citavi-Programmverzeichnisses verschoben werden; im Regelfall lautet der Pfad dann "C:\Program Files (x86)\Citavi 6\AddOns\QuotationsToolbox.dll". Der Unterordner muss ggf. erstellt werden.
