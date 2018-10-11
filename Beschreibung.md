@@ -14,7 +14,9 @@ Zur Installation des AddOns muss die Datei "[QuotationsToolbox.dll](https://gith
 ### 1. Alle externen Annotationen in direkte Zitate umwandeln
 
 ### 2. Externe Annotationen in den ausgewählten Farbtönen mit Textinhalt als Kommentare importieren
+
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Comment%20Color%20Picker.png)
+
 Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt.
 
 ### 3. Wissenselemente und dazugehörige Citavi-Annotationen mit Textinhalt des Wissenselements in die PDF re-exportieren
