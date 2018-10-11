@@ -18,7 +18,7 @@ Besser gucken, ob man nicht vorher auch 2. ausführen will. Sonst ist es zu spä
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Comment%20Color%20Picker.png)
 
-Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt. Der Befehl erstellt ein Kommentar für alle PDF-Annotationen, welche Textinhalt haben und in einer der ausgewählten Farben ist. Gleichzeitig wird noch ein direktes Zitat angelegt, welches mit dem gleichen Text verknüpft ist und als Inhalt den verknüpften Text erhält. Zitat und Kommentar werden auch miteinander verknüpft. Wenn ein Kommentar zu der exakt gleichen Textauswahl bereits besteht wird der Textinhalt dieses Kommentars mit dem Textinhalt der PDF-Annotation überschrieben.
+Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt. Der Befehl erstellt ein Kommentar für alle PDF-Annotationen, welche Textinhalt haben und in einer der ausgewählten Farben sind. Gleichzeitig wird noch ein direktes Zitat angelegt, welches mit dem gleichen Text verknüpft ist und als Inhalt den verknüpften Text erhält. Zitat und Kommentar werden auch miteinander verknüpft. Wenn ein Kommentar zu der exakt gleichen Textauswahl bereits besteht wird der Textinhalt dieses Kommentars mit dem Textinhalt der PDF-Annotation überschrieben.
 
 ### 3. Wissenselemente und dazugehörige Citavi-Annotationen mit Textinhalt des Wissenselements in die PDF re-exportieren
 Löscht alle vorhandenen PDF-Annotationen der Art "Markierung" (= Highlights) und eine zufällige Auswahl von PDF-Annotationen anderer Gattung (bspw. Freizeichnungsobjekte) – letzteres ist Bug, nicht Feature – und schreibt stattdessen neue PDF-Annotationen in die PDF, welche so aussehen wie die Citavi-Annotationen. Die neuen PDF-Annotationen erhalten den Text des Wissenselements als Inhalt.
@@ -118,6 +118,7 @@ Wer die roten Highlights nutzt, um Überschriften im Text hervorzuheben, aber zu
 Wandelt das ausgewählte Zitat in ein rotes Element um, wobei der vollständige Text als Kernaussage übernommen wird. Das ist dann sinnvoll, wenn man die roten Elemente nur nutzt, um Überschriften zu highlighten.
 
 ### 12. Ausgewählte Zitate verbinden
+Das ist insbesondere sinnvoll, wenn man vorher in einem Rutsch die PDF-Annotationen in direkte Zitate umgewandelt hat.
 
 ### 13. Zusammenfassung erstellen
 Erstellt ein leeres Wissenselement der Art Zusammenfassung, welches mit dem selben Text wie die ausgewählten Zitate verbunden ist.
