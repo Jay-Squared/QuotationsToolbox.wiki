@@ -21,6 +21,7 @@ Besser gucken, ob man nicht vorher auch 2. ausführen will. Sonst ist es zu spä
 Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt. Der Befehl erstellt ein Kommentar für alle PDF-Annotationen, welche Textinhalt haben und in einer der ausgewählten Farben ist. Gleichzeitig wird noch ein direktes Zitat angelegt, welches mit dem gleichen Text verknüpft ist und als Inhalt den verknüpften Text erhält. Zitat und Kommentar werden auch miteinander verknüpft. Wenn ein Kommentar zu der exakt gleichen Textauswahl bereits besteht wird der Textinhalt dieses Kommentars mit dem Textinhalt der PDF-Annotation überschrieben.
 
 ### 3. Wissenselemente und dazugehörige Citavi-Annotationen mit Textinhalt des Wissenselements in die PDF re-exportieren
+Löscht alle vorhandenen PDF-Annotationen der Art "Markierung" (= Highlights) und eine zufällige Auswahl von PDF-Annotationen anderer Gattung (bspw. Freizeichnungsobjekte) – letzteres ist Bug, nicht Feature – und schreibt stattdessen neue PDF-Annotationen in die PDF, welche so aussehen wie die Citavi-Annotationen. Die neuen PDF-Annotationen erhalten den Text des Wissenselements als Inhalt.
 
 ## Zitate und verknüpfte Citavi-Annotationen im Zitate-Reiter der Literaturverwaltung bearbeiten
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotations%20Context%20Menu.png)
