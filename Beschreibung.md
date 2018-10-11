@@ -9,3 +9,11 @@ Das AddOn ist in einem frühen Stadium. Soweit ersichtlich funktioniert es relat
 Zur Installation des AddOns muss die Datei "QuotationsToolbox.dll" in den "AddOns"-Unterordner des Citavi-Programmverzeichnisses verschoben werden; im Regelfall lautet der Pfad dann "C:\Program Files (x86)\Citavi 6\AddOns\QuotationsToolbox.dll". Der Unterordner muss ggf. erstellt werden.
 
 # Im Detail
+## Annotationen konvertieren im Titel-Menü
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Reference%20Menu.png)
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Comment%20Color%20Picker.png)
+
+## Zitate im Zitate-Reiter der Literaturverwaltung bearbeiten
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotations%20Context%20Menu.png)
+
+## Wissenselemente in der Wissensorganisation sortieren
