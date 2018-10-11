@@ -30,7 +30,8 @@ Das ergibt bspw. dann Sinn, wenn das Layout der PDF nicht mit dem Layout des Buc
 ### 4. Fenster zur Eingabe eines Seitenbereichs öffnen und danach zur vorherigen Annotation springen
 Das Öffnen eines Citavi-Zitats dauert gefühlte 0.5 Sekunden und man braucht die Maus. So viel Zeit hat heutzutage keiner. Dieser Befehl öffnet schnell ein kleines Fenster, in dem man eine Zahl eintippen kann, und öffnet dann das vorherige Fenster. So kann man blitzschnell mal eben 60 Zitate neu nummerieren, weil die alle nach Randnummern zitiert werden sollen. Das  geht besonders fix, wenn man im Freitextfeld 6 die Nummerierungsart eingetragen hat, und dann mit folgendem Makro die Nummerierungsart der ausgewählten Zitate auf Grundlage des Freitextfelds 6 in einem Rutsch geändert hat.
 
-` using System;
+```
+using System;
 using System.Linq;
 using System.ComponentModel;
 using System.Collections.Generic;
@@ -76,7 +77,8 @@ public static class CitaviMacro
 			}
 		}		
 	}
-} `
+}
+```
 
 ### 5. Kommentar mit selber Textstelle verknüpfen wie ein verknüpftes direktes Zitat
 Wenn man aus einem Zitat heraus ein Kommentar erstellt, ist mysteriöserweise der Kommentar mit dem Zitat verknüpft, aber nicht mit der selben Textstelle in der PDF. Dieser Befehl holt das nach, so dass die Textstelle auch die Kommentarannotation erhält.
@@ -92,11 +94,13 @@ Vermeidet die Situation, die 5. beseitigt. Der Kommentar wird direkt mit Zitat _
 ### 9. Text säubern.
 Dieser Befehl liest eine Datei "CitaviReplacements.txt" im Ordner “%Userprofile%\Citavi 6” aus und führt Zeile für Zeile ein Suchen und Ersetzen nach regulären Ausdrücken durch. Das ist etwa sinnvoll, wenn man automatisch Fußnotenzeichen aus dem Text des Wissenselement durchführen will. Das geht bspw. so:
 
-` // Delete digits preceded by a punctuation mark (but only some), unless preceded by a digit (negative lookbehind) or followed by a punctuation character (negative lookahead)
+```
+// Delete digits preceded by a punctuation mark (but only some), unless preceded by a digit (negative lookbehind) or followed by a punctuation character (negative lookahead)
 (?<![0-9])([\.\,])([0-9]+)(?![\p{P}]);;$1
 
 // Delete digits preceded by a punctuation mark – and whitespace– unless preceded by "fn", "n" or "p" (negative lookbehind) or followed by a punctuation character (negative lookahead)
-(?<! p| n| fn)([\p{P}])([\s]+)([0-9]+)(?![\p{P}]);;$1$2 `
+(?<! p| n| fn)([\p{P}])([\s]+)([0-9]+)(?![\p{P}]);;$1$2
+```
 
 Syntax ist, dass jede Zeile mit // beginnend ignoriert wird, der Suchausdruck links, der Ersetzen-Ausdruck rechts von zwei Semikolons stehen sollte.
 
