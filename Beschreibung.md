@@ -2,7 +2,7 @@
 
 Dieses AddOn bietet ein paar Funktionen, welches innerhalb Citavis das Zusammenspiel von Wissenselementen und PDF-Dateien, sowie die Weiterverwendung von Arbeit mit PDF-Dateien außerhalb Citavis, erleichtern soll. Insbesondere lassen sich externe PDF-Annotationen automatisch in Citavi-Annotationen und Wissenselemente umwandeln, es lassen sich Wissenselemente als PDF-Annotationen mit Inhalt exportieren, und Annotationen und Wissenselemente lassen sich nachträglich verbinden. Der Fokus liegt dabei derzeit auf direkten Zitaten und Kommentaren.
 
-Das AddOn ist in einem frühen Stadium. Soweit ersichtlich funktioniert es relativ zuverlässig, wenn das Einsatzszenarion "ein Titel, ein PDF-Anhang, PDF-Anhang hat nur Highlights, keine andere Annotationen" lautet. In anderen Fällen kann es kommentarlos die Funktion verweigern, oder PDF-Annotationen, welche keine Highlights eines Textes sind, können verloren gehen. In dem Fall kann gerne ein Bug-Report als Issue übermittelt werden. Letztenendes ist das aber ein AddOn, welches ich entwickelt habe, um mir meine Arbeit zu erleichtern. Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wie GitHub funktioniert.
+Das AddOn ist in einem frühen Stadium. Soweit ersichtlich funktioniert es relativ zuverlässig, wenn das Einsatzszenario "ein Titel, ein PDF-Anhang, PDF-Anhang hat nur Highlights, keine andere Annotationen" lautet, und im Vorschaubereich, nicht im eigenen Fenster angezeigt wird. In anderen Fällen kann es kommentarlos die Funktion verweigern, oder PDF-Annotationen, welche keine Highlights eines Textes sind, können verloren gehen. In dem Fall kann gerne ein Bug-Report als Issue übermittelt werden. Letztenendes ist das aber ein AddOn, welches ich entwickelt habe, um mir meine Arbeit zu erleichtern. Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wie GitHub funktioniert.
 
 # Installation
 
@@ -12,8 +12,11 @@ Zur Installation des AddOns muss die Datei "[QuotationsToolbox.dll](https://gith
 ## Annotationen konvertieren im Titel-Menü
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Reference%20Menu.png)
 ### 1. Alle externen Annotationen in direkte Zitate umwandeln
+
 ### 2. Externe Annotationen in den ausgewählten Farbtönen mit Textinhalt als Kommentare importieren
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Comment%20Color%20Picker.png)
+Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt.
+
 ### 3. Wissenselemente und dazugehörige Citavi-Annotationen mit Textinhalt des Wissenselements in die PDF re-exportieren
 
 ## Zitate und verknüpfte Citavi-Annotationen im Zitate-Reiter der Literaturverwaltung bearbeiten
