@@ -11,9 +11,12 @@ Zur Installation des AddOns muss die Datei "QuotationsToolbox.dll" in den "AddOn
 # Im Detail
 ## Annotationen konvertieren im Titel-Menü
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Reference%20Menu.png)
+### 1. Alle externen Annotationen in direkte Zitate umwandeln
+### 2. Externe Annotationen in den ausgewählten Farbtönen mit Textinhalt als Kommentare importieren
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Comment%20Color%20Picker.png)
+### 3. Wissenselemente und dazugehörige Citavi-Annotationen mit Textinhalt des Wissenselements in die PDF re-exportieren
 
-## Zitate im Zitate-Reiter der Literaturverwaltung bearbeiten
+## Zitate und verknüpfte Citavi-Annotationen im Zitate-Reiter der Literaturverwaltung bearbeiten
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotations%20Context%20Menu.png)
 
 ## Wissenselemente in der Wissensorganisation sortieren
