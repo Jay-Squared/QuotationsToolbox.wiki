@@ -104,8 +104,8 @@ Dieser Befehl liest eine Datei "CitaviReplacements.txt" im Ordner “%Userprofil
 
 Syntax ist, dass jede Zeile mit // beginnend ignoriert wird, der Suchausdruck links, der Ersetzen-Ausdruck rechts von zwei Semikolons stehen sollte.
 
-### 10. Kernaussage der markierten Rote Highlights im Title Case schreiben
-Wer die roten Highlights nutzt, um Überschriften im Text zu haben, aber zuviel kriegt, wenn die Kapitalisierung im Original der englischen Sprache noch mehr Gewalt antut als der Hausstil des Guardians, der hat hieran seine Freude.
+### 10. Kernaussage der markierten roten Elemente in englischer Überschriftenkapitalisierung schreiben
+Wer die roten Highlights nutzt, um Überschriften im Text hervorzuheben, aber zuviel kriegt, wenn die Kapitalisierung im Original der englischen Sprache noch mehr Gewalt antut als der Hausstil des Guardians, der hat hieran seine Freude.
 
 ### 11. Ausgewählte Zitate in rote Elemente umwandeln
 Wandelt das ausgewählte Zitat in ein rotes Element um, wobei der vollständige Text als Kernaussage übernommen wird. Das ist dann sinnvoll, wenn man die roten Elemente nur nutzt, um Überschriften zu highlighten.
