@@ -20,3 +20,11 @@ Zur Installation des AddOns muss die Datei "[QuotationsToolbox.dll](https://gith
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotations%20Context%20Menu.png)
 
 ## Wissenselemente in der Wissensorganisation sortieren
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Knowledge%20Organiser.png)
+### 1. Alle Wissenselemente innerhalb einer Kategorie nach Titel, innerhalb der Titel nach Position in der PDF sortieren
+Der im Screenshot sichtbare Kreis verdeutlicht die pro Titel erzeugten Zwischenüberschriften.
+### 2. Verknüpfte PDF im eigenen Fenster aufmachen
+Für diejenigen, welche vergessen, dass dies auch mit Mausklick bei gedrückter Strg-Taste auf das Kettensymbol geht
+### 3. Per Mausklick auf das verknüpfte Wissenselement springen (von Zitat zu Kommentar oder andersherum)
+### 4. Nur die ausgewählten Wissenselemente nach Titel, innerhalb der Titel nach Position in der PDF
+Diese Funktion erstellt keine Zwischenüberschriften.
