@@ -19,6 +19,89 @@ Zur Installation des AddOns muss die Datei "[QuotationsToolbox.dll](https://gith
 ## Zitate und verknüpfte Citavi-Annotationen im Zitate-Reiter der Literaturverwaltung bearbeiten
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotations%20Context%20Menu.png)
 
+### 1. Ausgewählte Wissenselemente nach verknüpfter Datei und Position innerhalb der PDF sortieren (sortiert vorrangig nach tatsächlicher Position, erst nachrangig nach Seitenbereich des Wissenselements)
+
+### 2. Seitenzahl an Wissenselement aufgrund der Startseite des Titels und Seitenzahl in der PDF zuweisen
+Wenn etwa ein Artikel auf S. 237 beginnt, und das Wissenselement mit einer Annotation auf S. 3 der PDF verknüpft ist, enthält es 239 als Seitenbereich.
+
+### 3. Nummerierungsart und Seitenbereich des in der Position in der PDF vorherigen Wissenselements an das ausgewählte Wissenselement zuweisen
+Das ergibt bspw. dann Sinn, wenn das Layout der PDF nicht mit dem Layout des Buches übereinstimmt (bspw. OUP eBooks) oder es Randnummern sind.
+
+### 4. Fenster zur Eingabe eines Seitenbereichs öffnen und danach zur vorherigen Annotation springen
+Das Öffnen eines Citavi-Zitats dauert gefühlte 0.5 Sekunden und man braucht die Maus. So viel Zeit hat heutzutage keiner. Dieser Befehl öffnet schnell ein kleines Fenster, in dem man eine Zahl eintippen kann, und öffnet dann das vorherige Fenster. So kann man blitzschnell mal eben 60 Zitate neu nummerieren, weil die alle nach Randnummern zitiert werden sollen. Das  geht besonders fix, wenn man im Freitextfeld 6 die Nummerierungsart eingetragen hat, und dann mit folgendem Makro die Nummerierungsart der ausgewählten Zitate auf Grundlage des Freitextfelds 6 in einem Rutsch geändert hat.
+`using System;
+using System.Linq;
+using System.ComponentModel;
+using System.Collections.Generic;
+using System.Windows.Forms;
+
+using SwissAcademic;
+using SwissAcademic.Citavi;
+using SwissAcademic.Citavi.Metadata;
+using SwissAcademic.Citavi.Shell;
+using SwissAcademic.Collections;
+
+public static class CitaviMacro
+{
+	public static void Main()
+	{	 
+		List<KnowledgeItem> quotations = Program.ActiveProjectShell.PrimaryMainForm.GetSelectedQuotations();
+		
+		Reference reference = Program.ActiveProjectShell.PrimaryMainForm.GetSelectedReferences()[0];
+		
+		NumberingType numberingType = new NumberingType();
+		bool ReplacePlaceRange = false;		
+		
+		switch(reference.CustomField6)
+		{
+			case "column":
+				numberingType = NumberingType.Column;
+				ReplacePlaceRange = true;
+				break;
+			case "margin":
+				numberingType = NumberingType.Margin;
+				ReplacePlaceRange = true;
+				break;
+			case "page":
+				numberingType = NumberingType.Page;
+				break;
+		}
+		
+		foreach (KnowledgeItem quotation in quotations)
+		{
+			if (quotation.PageRange.NumberingType != numberingType)
+			{
+				quotation.PageRange = quotation.PageRange.Update(numberingType);
+			}
+		}		
+	}
+}`
+### 5. Kommentar mit selber Textstelle verknüpfen wie ein verknüpftes direktes Zitat
+Wenn man aus einem Zitat heraus ein Kommentar erstellt, ist mysteriöserweise der Kommentar mit dem Zitat verknüpft, aber nicht mit der selben Textstelle in der PDF. Dieser Befehl holt das nach, so dass die Textstelle auch die Kommentarannotation erhält.
+
+### 6. Ausgewählten Kommentar und Zitat verknüpfen
+Genau ein Zitat, ein Kommentar auswählen. Dieser Befehl verknüpft die beiden miteinander. Dann kann man etwa 5. oder 8. ausführen.
+
+### 7. Kommentar zu Zitat erstellen
+Vermeidet die Situation, die 5. beseitigt. Der Kommentar wird direkt mit Zitat _und_ Text verknüpft.
+
+### 8. Zwischen Zitat und verknüpftem Kommentar hin- und herspringen.
+
+### 9. Text säubern.
+Dieser Befehl liest eine Datei "CitaviReplacements.txt" im Ordner “%Userprofile%\Citavi 6” aus und führt Zeile für Zeile ein Suchen und Ersetzen nach regulären Ausdrücken durch. Das ist etwa sinnvoll, wenn man automatisch Fußnotenzeichen aus dem Text des Wissenselement durchführen will. Das geht bspw. so:
+`// Delete digits preceded by a punctuation mark (but only some), unless preceded by a digit (negative lookbehind) or followed by a punctuation character (negative lookahead)
+(?<![0-9])([\.\,])([0-9]+)(?![\p{P}]);;$1
+
+// Delete digits preceded by a punctuation mark – and whitespace– unless preceded by "fn", "n" or "p" (negative lookbehind) or followed by a punctuation character (negative lookahead)
+(?<! p| n| fn)([\p{P}])([\s]+)([0-9]+)(?![\p{P}]);;$1$2`
+
+Syntax ist, dass jede Zeile mit // beginnend ignoriert wird, der Suchausdruck links, der Ersetzen-Ausdruck rechts von zwei Semikolons stehen sollte.
+
+### 10. 
+### 11.
+### 12.
+### 13.
+
 ## Wissenselemente in der Wissensorganisation sortieren
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Knowledge%20Organiser.png)
 ### 1. Alle Wissenselemente innerhalb einer Kategorie nach Titel, innerhalb der Titel nach Position in der PDF sortieren
