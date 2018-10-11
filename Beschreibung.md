@@ -1,21 +1,26 @@
 # Übersicht
 
-Dieses AddOn bietet ein paar Funktionen, welches innerhalb Citavis das Zusammenspiel von Wissenselementen und PDF-Dateien, sowie die Weiterverwendung von Arbeit mit PDF-Dateien außerhalb Citavis, erleichtern soll. Insbesondere lassen sich externe PDF-Annotationen automatisch in Citavi-Annotationen und Wissenselemente umwandeln, es lassen sich Wissenselemente als PDF-Annotationen mit Inhalt exportieren, und Annotationen und Wissenselemente lassen sich nachträglich verbinden. Der Fokus liegt dabei derzeit auf direkten Zitaten und Kommentaren.
+Dieses AddOn bietet ein paar Funktionen, welche innerhalb Citavis das Zusammenspiel von Wissenselementen und PDF-Dateien sowie die Weiterverwendung von Bearbeitungen an PDFs, welche außerhalb Citavis vorgenommen werden, erleichtern sollen. Insbesondere lassen sich externe PDF-Annotationen automatisch in Citavi-Annotationen und Wissenselemente mit Inhalt umwandeln, es lassen sich Wissenselemente als PDF-Annotationen mit Inhalt exportieren, und Annotationen und Wissenselemente lassen sich nachträglich verbinden. Der Fokus liegt dabei derzeit auf direkten Zitaten und Kommentaren.
 
-Das AddOn ist in einem frühen Stadium. Soweit ersichtlich funktioniert es relativ zuverlässig, wenn das Einsatzszenario "ein Titel, ein PDF-Anhang, PDF-Anhang hat nur Highlights, keine andere Annotationen" lautet, und im Vorschaubereich, nicht im eigenen Fenster angezeigt wird. In anderen Fällen kann es kommentarlos die Funktion verweigern, oder PDF-Annotationen, welche keine Highlights eines Textes sind, können verloren gehen. In dem Fall kann gerne ein Bug-Report als Issue übermittelt werden. Letztenendes ist das aber ein AddOn, welches ich entwickelt habe, um mir meine Arbeit zu erleichtern. Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wie GitHub funktioniert.
+Das AddOn ist in einem frühen Stadium. Soweit ersichtlich funktioniert es relativ zuverlässig, wenn das Einsatzszenario "ein Titel, ein PDF-Anhang, PDF-Anhang hat nur Highlights, keine andere Annotationen" lautet, und die PDF im Vorschaubereich, nicht im eigenen Fenster angezeigt wird. In anderen Fällen kann es kommentarlos die Funktion verweigern, oder PDF-Annotationen, welche keine Highlights eines Textes sind, können verloren gehen. In dem Fall kann gerne ein Bug-Report als Issue übermittelt werden. 
+
+Ich habe dieses AddOn entwickelt, um mir meine Arbeit zu erleichtern. Die Beschränkungen gehen darauf zurück.
+
+Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wie GitHub funktioniert, und was ein Pull Request ist.
 
 # Installation
 
 Zur Installation des AddOns muss die Datei "[QuotationsToolbox.dll](https://github.com/Jay-Squared/QuotationsToolbox/blob/master/QuotationsToolbox.dll)" in den "AddOns"-Unterordner des Citavi-Programmverzeichnisses verschoben werden; im Regelfall lautet der Pfad dann "C:\Program Files (x86)\Citavi 6\AddOns\QuotationsToolbox.dll". Der Unterordner muss ggf. erstellt werden.
 
 # Im Detail
+Im Folgenden werden die auf den Screenshots ersichtlichen und nummerierten Funktionen erläutert.
+
 ## Annotationen konvertieren im Titel-Menü
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Reference%20Menu.png)
 ### 1. Alle externen Annotationen in direkte Zitate umwandeln
 Besser gucken, ob man nicht vorher auch 2. ausführen will. Sonst ist es zu spät.
 
 ### 2. Externe Annotationen in den ausgewählten Farbtönen mit Textinhalt als Kommentare importieren
-
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Comment%20Color%20Picker.png)
 
 Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt. Der Befehl erstellt ein Kommentar für alle PDF-Annotationen, welche Textinhalt haben und in einer der ausgewählten Farben sind. Gleichzeitig wird noch ein direktes Zitat angelegt, welches mit dem gleichen Text verknüpft ist und als Inhalt den verknüpften Text erhält. Zitat und Kommentar werden auch miteinander verknüpft. Wenn ein Kommentar zu der exakt gleichen Textauswahl bereits besteht wird der Textinhalt dieses Kommentars mit dem Textinhalt der PDF-Annotation überschrieben.
@@ -24,6 +29,7 @@ Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele ve
 Löscht alle vorhandenen PDF-Annotationen der Art "Markierung" (= Highlights) und eine zufällige Auswahl von PDF-Annotationen anderer Gattung (bspw. Freizeichnungsobjekte) – letzteres ist Bug, nicht Feature – und schreibt stattdessen neue PDF-Annotationen in die PDF, welche so aussehen wie die Citavi-Annotationen. Die neuen PDF-Annotationen erhalten den Text des Wissenselements als Inhalt.
 
 ## Zitate und verknüpfte Citavi-Annotationen im Zitate-Reiter der Literaturverwaltung bearbeiten
+Ein Rechtsklick auf ein Zitat in der Literaturverwaltung öffnet das Kontextmenü mit den zusätzlichen Befehlen.
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotations%20Context%20Menu.png)
 
 ### 1. Ausgewählte Wissenselemente nach verknüpfter Datei und Position innerhalb der PDF sortieren (sortiert vorrangig nach tatsächlicher Position, erst nachrangig nach Seitenbereich des Wissenselements)
@@ -124,6 +130,7 @@ Das ist insbesondere sinnvoll, wenn man vorher in einem Rutsch die PDF-Annotatio
 Erstellt ein leeres Wissenselement der Art Zusammenfassung, welches mit dem selben Text wie die ausgewählten Zitate verbunden ist.
 
 ## Wissenselemente in der Wissensorganisation sortieren
+Ein Rechtsklick auf eine Kategorie oder Wissenselemente zeigt das jeweilige Kontextmenü mit den zusätzlichen Befehlen. 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Knowledge%20Organiser.png)
 ### 1. Alle Wissenselemente innerhalb einer Kategorie nach Titel, innerhalb der Titel nach Position in der PDF sortieren
 Der im Screenshot sichtbare Kreis verdeutlicht die pro Titel erzeugten Zwischenüberschriften.
