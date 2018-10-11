@@ -28,7 +28,7 @@ Wenn etwa ein Artikel auf S. 237 beginnt, und das Wissenselement mit einer Annot
 Das ergibt bspw. dann Sinn, wenn das Layout der PDF nicht mit dem Layout des Buches übereinstimmt (bspw. OUP eBooks) oder es Randnummern sind.
 
 ### 4. Fenster zur Eingabe eines Seitenbereichs öffnen und danach zur vorherigen Annotation springen
-Das Öffnen eines Citavi-Zitats dauert gefühlte 0.5 Sekunden und man braucht die Maus. So viel Zeit hat heutzutage keiner. Dieser Befehl öffnet schnell ein kleines Fenster, in dem man eine Zahl eintippen kann, und öffnet dann das vorherige Fenster. So kann man blitzschnell mal eben 60 Zitate neu nummerieren, weil die alle nach Randnummern zitiert werden sollen. Das  geht besonders fix, wenn man im Freitextfeld 6 die Nummerierungsart eingetragen hat, und dann mit folgendem Makro die Nummerierungsart der ausgewählten Zitate auf Grundlage des Freitextfelds 6 in einem Rutsch geändert hat.
+Das Öffnen eines Citavi-Zitats dauert gefühlte 0.5 Sekunden und man braucht die Maus. So viel Zeit hat heutzutage keiner. Dieser Befehl öffnet schnell ein kleines Fenster, in dem man eine Zahl eintippen kann, und springt danach auf das vorherige Wissenselement bzw. dessen Citavi-Annotation. So kann man blitzschnell mal eben 60 Zitate neu nummerieren, weil die alle nach Randnummern zitiert werden sollen. Das geht besonders fix, wenn man vorher im Freitextfeld 6 die gewünschte Nummerierungsart eingetragen und dann mit folgendem Makro die Nummerierungsart der ausgewählten Zitate auf Grundlage des Freitextfelds in einem Rutsch geändert hat.
 
 ```
 using System;
