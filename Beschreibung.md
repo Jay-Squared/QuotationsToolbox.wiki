@@ -23,16 +23,21 @@ Besser gucken, ob man nicht vorher auch 2. ausführen will. Sonst ist es zu spä
 ### 2. Externe Annotationen in den ausgewählten Farbtönen mit Textinhalt als Kommentare importieren
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Comment%20Color%20Picker.png)
 
-Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt. Der Befehl erstellt ein Kommentar für alle PDF-Annotationen, welche Textinhalt haben und in einer der ausgewählten Farben sind. Gleichzeitig wird noch ein direktes Zitat angelegt, welches mit dem gleichen Text verknüpft ist und als Inhalt den verknüpften Text erhält. Zitat und Kommentar werden auch miteinander verknüpft. Wenn ein Kommentar zu der exakt gleichen Textauswahl bereits besteht wird der Textinhalt dieses Kommentars mit dem Textinhalt der PDF-Annotation überschrieben.
+Dieser Befehl öffnet ein Auswahldialog, in der sich Farben auswählen lassen. Die angezeigten Farben sind die Farben der PDF-Markierungen in der PDF. Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt. 
+
+Nach Auswahl der Farben der zu bearbeitenden PDF-Markierungen erstellt der Befehl je einen Kommentar für jede PDF-Annotation, welche Textinhalt hat und in einer der ausgewählten Farben gehalten ist.  Wenn ein Kommentar zu der exakt gleichen Textauswahl bereits besteht wird der Textinhalt dieses Kommentars mit dem Textinhalt der PDF-Annotation überschrieben. Anders gesagt: Wissenselemente des Typs "Kommentar" in Citavi, welche mit einer Annotation in einer PDF verknüpft sind, lassen sich so in jedem PDF-Editor bearbeiten.
+
+Beim Ausführen des Befehls wird, falls noch kein textbereichsäquivalenter Kommentar vorhanden war, zusätzlich ein direktes Zitat angelegt, welches mit dem gleichen Text verknüpft ist und als Inhalt den markierten Text erhält. Zitat und Kommentar werden ebenfalls miteinander verknüpft.
 
 ### 3. Wissenselemente und dazugehörige Citavi-Annotationen mit Textinhalt des Wissenselements in die PDF re-exportieren
-Löscht alle vorhandenen PDF-Annotationen der Art "Markierung" (= Highlights) und eine zufällige Auswahl von PDF-Annotationen anderer Gattung (bspw. Freizeichnungsobjekte) – letzteres ist Bug, nicht Feature – und schreibt stattdessen neue PDF-Annotationen in die PDF, welche so aussehen wie die Citavi-Annotationen. Die neuen PDF-Annotationen erhalten den Text des Wissenselements als Inhalt.
+Löscht alle vorhandenen PDF-Annotationen der Art "Markierung" (= Highlights) und eine zufällige Auswahl von PDF-Annotationen anderer Gattung (bspw. Freizeichnungsobjekte) – letzteres ist Bug, nicht Feature – und schreibt stattdessen neue PDF-Annotationen in die PDF, welche so aussehen wie die Citavi-Annotationen. Die neuen PDF-Annotationen erhalten den Text des Wissenselements als Inhalt. Bisher beschränkt sich der Export auf rote Elemente, direkte Zitate, und Kommentare. Dies wird aber bald ausgebaut. Wer diese Funktion nutzt, sollte den automatischen Export von Annotationen in Citavi ausschalten.
 
 ## Zitate und verknüpfte Citavi-Annotationen im Zitate-Reiter der Literaturverwaltung bearbeiten
 Ein Rechtsklick auf ein Zitat in der Literaturverwaltung öffnet das Kontextmenü mit den zusätzlichen Befehlen.
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotations%20Context%20Menu.png)
 
-### 1. Ausgewählte Wissenselemente nach verknüpfter Datei und Position innerhalb der PDF sortieren (sortiert vorrangig nach tatsächlicher Position, erst nachrangig nach Seitenbereich des Wissenselements)
+### 1. Ausgewählte Wissenselemente nach verknüpfter Datei und Position innerhalb der PDF sortieren 
+Sortiert vorrangig nach tatsächlicher Position, erst nachrangig nach Seitenbereich des Wissenselements.
 
 ### 2. Seitenzahl an Wissenselement aufgrund der Startseite des Titels und Seitenzahl in der PDF zuweisen
 Wenn etwa ein Artikel auf S. 237 beginnt, und das Wissenselement mit einer Annotation auf S. 3 der PDF verknüpft ist, enthält es 239 als Seitenbereich.
