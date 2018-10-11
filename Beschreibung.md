@@ -12,12 +12,13 @@ Zur Installation des AddOns muss die Datei "[QuotationsToolbox.dll](https://gith
 ## Annotationen konvertieren im Titel-Menü
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Reference%20Menu.png)
 ### 1. Alle externen Annotationen in direkte Zitate umwandeln
+Besser gucken, ob man nicht vorher auch 2. ausführen will. Sonst ist es zu spät.
 
 ### 2. Externe Annotationen in den ausgewählten Farbtönen mit Textinhalt als Kommentare importieren
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Comment%20Color%20Picker.png)
 
-Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt.
+Das Fenster ist nicht schön, funktioniert aber. Es sei dann, man hat zuviele verschiedene Farben benutzt. Der Befehl erstellt ein Kommentar für alle PDF-Annotationen, welche Textinhalt haben und in einer der ausgewählten Farben ist. Gleichzeitig wird noch ein direktes Zitat angelegt, welches mit dem gleichen Text verknüpft ist und als Inhalt den verknüpften Text erhält. Zitat und Kommentar werden auch miteinander verknüpft. Wenn ein Kommentar zu der exakt gleichen Textauswahl bereits besteht wird der Textinhalt dieses Kommentars mit dem Textinhalt der PDF-Annotation überschrieben.
 
 ### 3. Wissenselemente und dazugehörige Citavi-Annotationen mit Textinhalt des Wissenselements in die PDF re-exportieren
 
