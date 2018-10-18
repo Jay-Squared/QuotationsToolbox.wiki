@@ -10,7 +10,7 @@ Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wi
 
 # Installation
 
-Zur Installation des AddOns muss die Datei "[QuotationsToolbox.dll](https://github.com/Jay-Squared/QuotationsToolbox/blob/master/QuotationsToolbox.dll)" in den "AddOns"-Unterordner des Citavi-Programmverzeichnisses verschoben werden; im Regelfall lautet der Pfad dann "C:\Program Files (x86)\Citavi 6\AddOns\QuotationsToolbox.dll". Der Unterordner muss ggf. erstellt werden.
+Zur Installation des AddOns muss die Datei "[QuotationsToolbox.dll](https://raw.githubusercontent.com/Jay-Squared/QuotationsToolbox/master/QuotationsToolbox.dll)" in den "AddOns"-Unterordner des Citavi-Programmverzeichnisses verschoben werden; im Regelfall lautet der Pfad dann "C:\Program Files (x86)\Citavi 6\AddOns\QuotationsToolbox.dll". Der Unterordner muss ggf. erstellt werden.
 
 # Im Detail
 Im Folgenden werden die auf den Screenshots ersichtlichen und nummerierten Funktionen erläutert.
