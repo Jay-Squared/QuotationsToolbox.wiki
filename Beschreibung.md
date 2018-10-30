@@ -31,6 +31,8 @@ Nachdem die Lesephase abgeschlossen ist, kann die Datei über das Kontextmenü w
 
 Ein Klick auf den entsprechenden Befehl öffnet ein Fenster, in welchem die mit der entsprechenden Zitatart korrespondierende Farbe gewählt werden kann. Es können auch mehrere Farben für eine Zitatart benutzt worden sein, dann lassen sich mehrere Farben anwählen. Was ungünstig wäre, wäre wenn eine Farbe für mehrere Zitatarten stünde.
 
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Color%20Picker.png)
+
 Das Farbauswahlfenster bietet noch zwei zusätzliche Optionen: 
 
 "Redraw Annotations" berechnet die Dimension der Markierung neu, indem es versucht, den rechten und linken Rand der Markierung zu begradigen (außer in der ersten und letzten markierten Zeile) Lücken in der Markierung zu schließen, und die Markierung so zu gestalten, dass innerhalb einer Gesamtmarkierung die Einzelmarkierung jeder Textzeile am Ende der Einzelmarkierung der vorherigen Zeile beginnt und am Anfang der nächsten endet. Das ist im Regelfall bei gescannten Dokumenten sinnvoll, weil der Im- und Export von Markierungen in Citavi sonst dazu führt, dass die PDF-Markierungen später in anderen Readern zerrissen werden.
