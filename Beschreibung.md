@@ -42,9 +42,11 @@ Das Farbauswahlfenster bietet noch zwei zusätzliche Optionen:
 * "_**Redraw annotations**_" berechnet die Dimension der Markierung neu, indem es versucht, den rechten und linken Rand der Markierung zu begradigen (außer in der ersten und letzten markierten Zeile), Lücken in der Markierung zu schließen, und die Markierung so zu gestalten, dass innerhalb einer Gesamtmarkierung die Einzelmarkierung jeder Textzeile am Ende der Einzelmarkierung der vorherigen Zeile beginnt und am Anfang der nächsten endet. Das ist im Regelfall bei gescannten Dokumenten sinnvoll, weil der Im- und Export von Markierungen durch Citavi sonst dazu führt, dass die PDF-Markierungen später in anderen Readern zerrissen werden. Dieses Problem besteht unabhängig von der Verwendung des AddOns, dieses bietet nur eine Option an, das Problem zu umgehen.
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Ohne%20Redraw%20Annotations.png)
+
 **_Exportierte Markierung ohne Neuberechnung der Annotation_**
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Mit%20Redraw%20Annotations.png)
+
 **_Exportierte Markierung mit Neuberechnung der Annotation_**
 
 * "_**Import empty annotations**_" bedeutet, dass leere Markierungen zu Zitaten umgewandelt werden, deren Text der Text des markierten Wissenselements ist. Das ist bei wörtlichen Zitaten sinnvoll, da man sonst den markierten Text stets als Text der Markierung übernehmen müsste. Einige wenige PDF-Reader, insbesondere [Adobe Acrobat](https://answers.acrobatusers.com/How-I-Copy-selected-text-Highlight-comment-pop-ups-box-Using-Acrobat-8-Reader-9-shared-review-q15510.aspx) (nicht aber Acrobat Reader) können das Übernehmen automatisch. Für alle anderen ist es sinnvoll, den Haken für wörtliche Zitate ausgewählt zu lassen, für die anderen Zitattypen aber nicht. So ist auch das Standardverhalten. Zu beachten ist, dass das AddOn vorrangig immer den Text der Markierung imporiert, selbst bei wörtlichen Zitaten und selbst wenn die Option "Import Empty Annotations" gewählt ist. So kann man etwa die meisten wörtlichen Zitatmarkierungen erst einmal leer lassen, aber bei einzelnen Markierungen schon einmal den Text des zukünftigen Wissenselements in die Markierung schreiben, etwa für eine Ellipsis, etc.
