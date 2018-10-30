@@ -31,6 +31,8 @@ Es bietet sich an, in der Lesephase am Tablet auch "andere" Annotationen, also e
 
 Nachdem die Lesephase abgeschlossen ist, kann die Datei über das Kontextmenü wieder in den Citavi-Ordner verschoben werden, muss aber nicht. Sodann lassen sich über das Titel-Menü die PDF-Markierungen nach Zitatart getrennt importieren.
 
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Reference%20Menu.png)
+
 Ein Klick auf den entsprechenden Befehl öffnet ein Fenster, in welchem die mit der entsprechenden Zitatart korrespondierende Farbe gewählt werden kann. Es können auch mehrere Farben für eine Zitatart benutzt worden sein, dann lassen sich mehrere Farben anwählen. Was ungünstig wäre, wäre wenn eine Farbe für mehrere Zitatarten stünde.
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Color%20Picker.png)
