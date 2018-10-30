@@ -19,6 +19,8 @@ Im Folgenden werden Funktionen des AddOns anhand der Arbeitsphasen, in welchen s
 
 Citavi speichert standardmäßig alle Anhänge in einem eigenen Projektunterordner. Insbesondere bei großen Projekten möchte man manchmal aber die Möglichkeit haben, einzelne Anhänge selektiv in einen synchronisierten Clouddienst, wie etwa Dropbox, OneDrive, etc. zu verschieben. Der Befehl "Move selected attachment to folder" im Kontextmenü für Anhänge macht es möglich, einzelne Dateien zu verschieben, ohne die Verknüpfung zwischen Datei und Citavi-Titel aufzuheben.
 
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Attachment%20Poup%20Menu.png)
+
 So lassen sich PDFs etwa bequem am Tablet lesen. PDFs mit Textebene lassen sich farbig markieren, so dass die Markierungen später automatisch in Zitate in Citavi umgewandelt werden können. Dabei bietet es sich an, für jede zukünftige Zitatart eine eigene Farbe zu verwenden. Wenn es kein direktes Zitat ist, also etwa ein Kommentar oder eine Zusammenfassung, sollte der Text des zukünftigen Wissenselements in das Textfeld der Markierung geschrieben werden. Wenn eine Markierung einer bestimmten Farbe später als Kommentar importiert wird, legt das AddOn gleichzeitig ein Wissenselement der Art "direktes Zitat" an, welches mit dem selben Text verknüpft wird, und als Inhalt den markierten Text erhält. Es ist also nicht notwendig – und auch nicht möglich – Kommentare als "Antwort" zum Text einer Markierung hinzuzufügen, wie dies etwa in Adobe Acrobat [möglich](https://helpx.adobe.com/at/acrobat/using/comments.html) ist, und diese Antworten als Wissenselement zu importieren.
 
 Derzeit unterstützt das AddOn nur den Import von Markierungen als direktes Zitat, rotes Element, Kommentar, oder Zusammenfassung.
