@@ -53,6 +53,10 @@ Das Farbauswahlfenster bietet noch zwei zusätzliche Optionen:
 
 Der automatische Import, einmal angestoßen, dauert relativ lange. Als Anhaltspunkt dauert der Import von etwa 350 wörtlichen Zitaten aus einem 700-Seiten-Dokument auf einem 2015er Intel Core i5 über eine Minute. Selbst im besten Fall würde der Import Zeit dauern, aber neben der Zeit, welche zum Iterieren über jedes einzelne Element auf jeder Seite der PDF benötigt wird, ist, dass die beiden Optionen jeweils eine eigenständiges Neuberechnen aller Annotationen erzwingt. Für die Funktion "Redraw Annotations" sollte ersichtlich sein warum. Für die Funktion "Import Empty Annotations" liegt das an einem Bug in Citavi. Citavi kann von Haus den markierten Text von externen PDF-Markierungen nicht sinnvoll erkennen, weil es Zeile für Zeile der Markierung durchgeht, und dabei alle Zeichen, welche irgendwie in die Zeile reinragen, als Text der Zeile übernimmt. Das führt dazu, dass je nach Layout des Textes beim Umwandeln der externen PDF-Markierung in ein Wissenselement ziemlicher Unsinn dabei herauskommt. Dieses AddOn vermeidet das Problem, aber auf eine recht brutale Weise, indem es eine temporäre Markierung erstellt, welche nur noch aus bis zu drei Rechtecken, erste Zeile, mittlerer Bereich, unterste Zeile besteht. Für einen links-nach-rechts, einspaltigen Text ist das Ergebnis wesentlich besser als Citavis eigene Umwandlung von externen PDF-Markierungen, aber es ist auch rechenintensiver.
 
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Texterkennung.png)
+
+_**Beispiel der fehlerhaften Umwandlung von externen PDF-Markierungen bei Nutzung der Citavi-internen Umwandlungsfunktion (oberes Wissenselement) und bei Nutzung des AddOns (unteres Wissenselement)**_
+
 ## 3. Phase: Zitate und Wissenselemente sortieren und bearbeiten
 
 ## 4. Phase: Zitate als PDF-Markierungen re-importieren
