@@ -59,6 +59,12 @@ _**Beispiel der fehlerhaften Umwandlung von externen PDF-Markierungen bei Nutzun
 
 ## 3. Phase: Zitate und Wissenselemente sortieren und bearbeiten
 
-## 4. Phase: Zitate als PDF-Markierungen re-importieren
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotation%20Popup%20Menu%20Position.png)
+
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotation%20Popup%20Menu%20Comments.png)
+
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotation%20Popup%20Menu%20Quick%20References.png)
+
+## 4. Phase: Zitate als PDF-Markierungen mit Textinhalt oder Bookmarks in die PDF re-exportieren
 
 ## 5. Phase: Zitate aus einem PDF-Dokument wiederherstellen
