@@ -6,6 +6,8 @@ Das AddOn ist in einem frühen Stadium. Soweit ersichtlich funktioniert es relat
 
 Ich habe dieses AddOn entwickelt, um mir meine Arbeit zu erleichtern. Beschränkungen gehen darauf zurück.
 
+Dieses AddOn ist nicht mit Projekten in der Citavi Cloud getestet worden.
+
 Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wie GitHub funktioniert, und was ein Pull Request ist.
 
 # Installation
