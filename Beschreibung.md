@@ -74,3 +74,9 @@ _**Beispiel der fehlerhaften Umwandlung von externen PDF-Markierungen bei Nutzun
 ## 4. Phase: Zitate als PDF-Markierungen mit Textinhalt oder Bookmarks in die PDF re-exportieren
 
 ## 5. Phase: Zitate aus einem PDF-Dokument wiederherstellen
+
+Wenn in der 4. Phase die Wissenselemente als PDF-Markierungen in die PDF exportiert wurden, ist das Wiederherstellen der Zitate nur noch eine Frage des sinnvollen Wählens der Optionen beim Import: "Import empty annotations" und "Redraw annotations" müssen für jeden Zitattyp abgewählt werden.
+
+Zu beachten ist, dass der Textinhalt von PDF-Markierungen keine Formatierung hat. Die Formatierung der Wissenselemente ginge in diesem Fall des Austauschs von Wissenselementen zwischen Projekten oder der Wiederherstellung von Wissenselementen aus der PDF also verloren. 
+
+Mehrseitige Wissenselemente führen dazu, dass als Annotation nur die Markierung auf der ersten Seite des Zitats erscheint, die Teile auf den folgenden Seiten aber als "externe" Annotation, also Unterstreichung in der gleichen Farbe in Citavi angezeigt werden. Über den Befehl "Merge Annotations" im Tool-Menü des Vorschaubereichs lassen sich aber alle Annotationen, welche zusammengehören, wieder innerhalb des Wissenselements vereinigen. 
