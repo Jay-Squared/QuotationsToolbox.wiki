@@ -19,13 +19,11 @@ Im Folgenden werden Funktionen des AddOns anhand der Arbeitsphasen, in welchen s
 
 ## 1. Phase: Lesen einer PDF
 
-Citavi speichert standardmäßig alle Anhänge in einem eigenen Projektunterordner. Insbesondere bei großen Projekten möchte man manchmal aber die Möglichkeit haben, einzelne Anhänge selektiv in einen synchronisierten Clouddienst, wie etwa Dropbox, OneDrive, etc. zu verschieben. Der Befehl "Move selected attachment to folder" im Kontextmenü für Anhänge macht es möglich, einzelne Dateien zu verschieben, ohne die Verknüpfung zwischen Datei und Citavi-Titel aufzuheben.
+Citavi speichert standardmäßig alle Anhänge in einem eigenen Projektunterordner. Insbesondere bei großen Projekten möchte man manchmal aber die Möglichkeit haben, einzelne Anhänge selektiv in einen synchronisierten Clouddienst, wie etwa Dropbox, OneDrive, etc. zu verschieben. Der Befehl "Move local attachments of selected references to a different folder" im Titelmenü macht es möglich, die Anhänge von mehreren ausgewählten Titel auf einmal verschieben, ohne die Verknüpfung zwischen Datei und Citavi-Titel aufzuheben.
 
-![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Attachment%20Poup%20Menu.png)
+![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Move%20attachments.png)
 
-So lassen sich PDFs etwa bequem am Tablet lesen. PDFs mit Textebene lassen sich farbig markieren, so dass die Markierungen später automatisch in Zitate in Citavi umgewandelt werden können. Dabei bietet es sich an, für jede zukünftige Zitatart eine eigene Farbe zu verwenden. Wenn es kein direktes Zitat ist, also etwa ein Kommentar oder eine Zusammenfassung, sollte der Text des zukünftigen Wissenselements in das Textfeld der Markierung geschrieben werden. Wenn eine Markierung einer bestimmten Farbe später als Kommentar importiert wird, legt das AddOn gleichzeitig ein Wissenselement der Art "direktes Zitat" an, welches mit dem selben Text verknüpft wird, und als Inhalt den markierten Text erhält. Es ist also nicht notwendig – und auch nicht möglich – Kommentare als "Antwort" zum Text einer Markierung hinzuzufügen, wie dies etwa in Adobe Acrobat [möglich](https://helpx.adobe.com/at/acrobat/using/comments.html) ist, und diese Antworten als Wissenselement zu importieren.
-
-Derzeit unterstützt das AddOn nur den Import von Markierungen als direktes Zitat, rotes Element, Kommentar, oder Zusammenfassung.
+Durch das Verschieben lassen sich PDFs etwa bequem am Tablet lesen. PDFs mit Textebene lassen sich farbig markieren, so dass die Markierungen später automatisch in Zitate in Citavi umgewandelt werden können. Dabei bietet es sich an, für jede zukünftige Zitatart eine eigene Farbe zu verwenden. Wenn es kein direktes Zitat ist, also etwa ein Kommentar oder eine Zusammenfassung, sollte der Text des zukünftigen Wissenselements in das Textfeld der Markierung geschrieben werden. Wenn eine Markierung einer bestimmten Farbe später als Kommentar importiert wird, legt das AddOn gleichzeitig ein Wissenselement der Art "direktes Zitat" an, welches mit dem selben Text verknüpft wird, und als Inhalt den markierten Text erhält. Es ist also nicht notwendig – und auch nicht möglich – Kommentare als "Antwort" zum Text einer Markierung hinzuzufügen, wie dies etwa in Adobe Acrobat [möglich](https://helpx.adobe.com/at/acrobat/using/comments.html) ist, und diese Antworten als Wissenselement zu importieren.
 
 Es bietet sich an, in der Lesephase am Tablet auch "andere" Annotationen, also etwa Pfeile, Unterstreichungen, etc. hinzuzufügen. Diese lassen sich zwar nicht als Zitate importieren, aber in Citavi mit der Funktion "Alle Annotationen anzeigen" von Hause aus anzeigen.
 
@@ -63,6 +61,12 @@ Für die Funktion "Import Empty Annotations" liegt das an einem Bug in Citavi. C
 
 _**Beispiel der fehlerhaften Umwandlung von externen PDF-Markierungen bei Nutzung der Citavi-internen Umwandlungsfunktion (oberes Wissenselement) und bei Nutzung des AddOns (unteres Wissenselement)**_
 
+* "_**Redraw annotations**_"
+
+* "_**Import highlight comment/text as core statement**_"
+
+Wenn ein Highlight Text enthält (ein PDF-Highlight kann Text enthalten, welcher vom markierten Text verschieden ist), so wird dieser Text, wenn die Option angewählt ist, als Kernaussage importiert, wohingegen der Haupttext des Wissenselements aus dem markierten Text besteht. So lassen sich bereits beim Lesen im Tablet die Kernaussagen bilden.
+
 ## 3. Phase: Zitate und Wissenselemente sortieren und bearbeiten
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotation%20Popup%20Menu%20Position.png)
@@ -70,6 +74,8 @@ _**Beispiel der fehlerhaften Umwandlung von externen PDF-Markierungen bei Nutzun
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotation%20Popup%20Menu%20Comments.png)
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Quotation%20Popup%20Menu%20Quick%20References.png)
+
+Das AddOn ändert das Standardverhalten von Citavi in ein paar Aspekten. So wird im Reiter "Zitate, Kommentare…" des Titels versucht, eine streng geometrische Sortierung der Wissenselemente zu erzwingen (welche auch per Strg+Shift+O herbeigeführt werden kann, wenn der Automatismus versagt). Des weiteren führt die Auswahl einer Annotation im Vorschaubereich oder im F11-Fenster dazu, dass das korrespondierende Wissenselement ausgewählt wird, und zwar sowohl in der Literatur- als auch in der Wissensverwaltung (in letzterer nur, wenn eine Kategorie aktiv ist)!
 
 ## 4. Phase: Zitate als PDF-Markierungen mit Textinhalt oder Bookmarks in die PDF re-exportieren
 
