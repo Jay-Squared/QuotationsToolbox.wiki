@@ -1,4 +1,5 @@
 [[Deutsch](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung)]
 
-
-To install, download [QuotationsToolbox.dll](https://github.com/Jay-Squared/QuotationsToolbox/releases/download/v0.2/QuotationsToolbox.dll) and move to a folder "AddOns" in your Citavi programme directory.
+This AddOn’s core functionality is the addition of an automatic import option for knowledge items from PDF annotations created in another PDF editor. It also does a few other things, such as allowing you to merge existing knowledge items, or forcing an automatic geometric order of knowledge items based on their position within an attachment.
+To install, download the newest version of the [QuotationsToolbox.dll](https://github.com/Jay-Squared/QuotationsToolbox/releases/) and move the DLL to a folder "AddOns" in your Citavi programme directory. The AddOn is usually compiled against the newest beta version of Citavi, so might be incompatible with older versions. So far, the description is only available in German, but even that one might be outdated. Anyways, have a look at the pictures there to get an idea as to what the AddOn does.
+It probably doesn't work reliably with a Citavi Cloud project. I wouldn't know.
