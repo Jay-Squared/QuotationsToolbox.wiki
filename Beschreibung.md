@@ -2,7 +2,7 @@
 
 Dieses AddOn bietet ein paar Funktionen, welche innerhalb Citavis das Zusammenspiel von Wissenselementen und PDF-Dateien sowie die Weiterverwendung von Bearbeitungen an PDFs, welche außerhalb Citavis vorgenommen werden, erleichtern sollen. Insbesondere lassen sich externe PDF-Markierungen automatisch in Citavi-Annotationen und Wissenselemente mit Inhalt umwandeln, es lassen sich Wissenselemente als PDF-Markierungen mit Inhalt exportieren, und Annotationen und Wissenselemente lassen sich nachträglich verbinden.
 
-Das AddOn ist in einem frühen Stadium. Soweit ersichtlich funktioniert es relativ zuverlässig, wenn die PDF im Vorschaubereich, nicht im eigenen Fenster angezeigt wird.
+Das AddOn ist in einem frühen Stadium.
 
 Ich habe dieses AddOn entwickelt, um mir meine Arbeit zu erleichtern. Beschränkungen gehen darauf zurück.
 
