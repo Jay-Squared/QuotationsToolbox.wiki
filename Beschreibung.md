@@ -1,6 +1,6 @@
 # Übersicht
 
-Dieses AddOn bietet ein paar Funktionen, welche innerhalb Citavis das Zusammenspiel von Wissenselementen und PDF-Dateien sowie die Weiterverwendung von Bearbeitungen an PDFs, welche außerhalb Citavis vorgenommen werden, erleichtern sollen. Insbesondere lassen sich externe PDF-Markierungen automatisch in Citavi-Annotationen und Wissenselemente mit Inhalt umwandeln, es lassen sich Wissenselemente als PDF-Markierungen mit Inhalt exportieren, und Annotationen und Wissenselemente lassen sich nachträglich verbinden.
+Dieses AddOn bietet ein paar Funktionen, welche innerhalb Citavis das Zusammenspiel von Wissenselementen und PDF-Dateien sowie die Weiterverwendung von Bearbeitungen an PDFs, welche außerhalb Citavis vorgenommen werden, erleichtern sollen. Insbesondere lassen sich externe PDF-Markierungen automatisch in Citavi-Annotationen und Wissenselemente mit Inhalt umwandeln, es lassen sich Wissenselemente als PDF-Markierungen mit Inhalt exportieren, und Annotationen und Wissenselemente lassen sich nachträglich verbinden. Weiterhin bietet das AddOn ein paar zusätzliche Sortierfunktionen an, inbsesondere werden Zitate nach Position innerhalb der PDF sortiert. Solange im Freitextfeld 8 die Anzahl der Spalten angegeben wird, funktioniert dies auch bei mehrspaltigem Text
 
 Das AddOn ist in einem frühen Stadium.
 
