@@ -32,7 +32,7 @@ Es bietet sich an, in der Lesephase am Tablet auch "andere" Annotationen, also e
 
 ## 2. Phase: Markierungen als Zitate importieren
 
-Nachdem die Lesephase abgeschlossen ist, kann die Datei über das Kontextmenü wieder in den Citavi-Ordner verschoben werden, muss aber nicht. Sodann lassen sich über das Titel-Menü die PDF-Markierungen nach Zitatart getrennt importieren.
+Nachdem die Lesephase abgeschlossen ist, kann die Datei über das Kontextmenü wieder in den Citavi-Ordner verschoben werden, muss aber nicht. Sodann lassen sich im Tool-Menü der PDF-Vorschau die PDF-Markierungen nach Zitatart getrennt importieren.
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Preview%20Menu.png)
 
