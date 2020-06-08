@@ -100,6 +100,6 @@ Mehrseitige Wissenselemente führen dazu, dass als Annotation nur die Markierung
 
 ## 6. Phase: Die Arbeit an der Publikation in Word
 
-Das AddOn fügt dem Filtertrichter in der Wissensorganisation einen weiteren Befehl hinzu: "By knowledge item IDs in clipboard" erwartet eine Liste von IDs in der Zwischenablage. Beim Klick auf den Filter zeigt die Wissensorganisation dann genau diese Wissenselemente mit diesen IDs an. Die IDs lassen sich in Word anhand eines [VBA-Makros](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviCopyKnowledgeItemID.bas) ermitteln. Somit kann man schnell von einem Nachweis mit Wissenselement in Word zum Wissenselement in Citavi wechseln, selbst wenn das Word-AddOn den Befehl "Wissenselement in Citavi öffnen" nicht anzeigt.
+Das AddOn fügt dem Filtertrichter in der Wissensorganisation einen weiteren Befehl hinzu: "By knowledge item IDs in clipboard" erwartet eine Liste von IDs in der Zwischenablage. Beim Klick auf den Filter zeigt die Wissensorganisation dann genau diese Wissenselemente mit diesen IDs an. Die IDs lassen sich in Word anhand eines [VBA-Makros](https://github.com/Jay-Squared/CitaviWordMacros/wiki#citavicopyknowledgeitemid) ermitteln. Somit kann man schnell von einem Nachweis mit Wissenselement in Word zum Wissenselement in Citavi wechseln, selbst wenn das Word-AddOn den Befehl "Wissenselement in Citavi öffnen" nicht anzeigt.
 
 ![Wissenselemente in der Wissensorganisation nach ID filtern](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/FilterByID.png)
