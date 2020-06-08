@@ -40,7 +40,13 @@ Ein Klick auf den entsprechenden Befehl öffnet ein Fenster, in welchem die mit 
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Color%20Picker.png)
 
-Das Farbauswahlfenster bietet noch weitere Optionen: 
+### Optionen beim Import
+
+Das Farbauswahlfenster bietet noch weitere Optionen und zwar:
+
+* [Redraw annotations](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#redraw-annotations)
+* [Import empty annotations](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#import-empty-annotations)
+* [Import highlight comment/text as core statement](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#import-highlight-commenttext-as-core-statement)
 
 ### Redraw annotations
 
