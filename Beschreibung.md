@@ -6,6 +6,7 @@ Die Beschreibung nach verschiedenen Arbeitsphasen bietet einen Überblick über 
 
 * [1. Phase: Lesen einer PDF](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#1-phase-lesen-einer-pdf)
 * [2. Phase: Markierungen als Zitate importieren](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#2-phase-markierungen-als-zitate-importieren)
+** [Optionen beim Import](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#optionen-beim-import)
 * [3. Phase: Zitate und Wissenselemente sortieren und bearbeiten](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#3-phase-zitate-und-wissenselemente-sortieren-und-bearbeiten)
 * [4. Phase: Zitate als PDF-Markierungen mit Textinhalt oder Bookmarks in die PDF re-exportieren](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#4-phase-zitate-als-pdf-markierungen-mit-textinhalt-oder-bookmarks-in-die-pdf-re-exportieren)
 * [5. Phase: Zitate aus einem PDF-Dokument wiederherstellen](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#5-phase-zitate-aus-einem-pdf-dokument-wiederherstellen)
