@@ -1,14 +1,17 @@
 # Übersicht
 
-Dieses AddOn bietet ein paar Funktionen, welche innerhalb Citavis das Zusammenspiel von Wissenselementen und PDF-Dateien sowie die Weiterverwendung von Bearbeitungen an PDFs, welche außerhalb Citavis vorgenommen werden, erleichtern sollen. Insbesondere lassen sich externe PDF-Markierungen automatisch in Citavi-Annotationen und Wissenselemente mit Inhalt umwandeln, es lassen sich Wissenselemente als PDF-Markierungen mit Inhalt exportieren, und Annotationen und Wissenselemente lassen sich nachträglich verbinden. Weiterhin bietet das AddOn ein paar zusätzliche Sortierfunktionen an, inbsesondere werden Zitate nach Position innerhalb der PDF sortiert. Solange im Freitextfeld 8 die Anzahl der Spalten angegeben wird, funktioniert dies auch bei mehrspaltigem Text
+Dieses AddOn bietet ein paar Funktionen, welche innerhalb Citavis das Zusammenspiel von Wissenselementen und PDF-Dateien sowie die Weiterverwendung von Bearbeitungen an PDFs, welche außerhalb Citavis vorgenommen werden, erleichtern sollen. Insbesondere lassen sich externe PDF-Markierungen automatisch in Citavi-Annotationen und Wissenselemente mit Inhalt umwandeln, es lassen sich Wissenselemente als PDF-Markierungen mit Inhalt exportieren, und Annotationen und Wissenselemente lassen sich nachträglich verbinden. Weiterhin bietet das AddOn ein paar zusätzliche Sortierfunktionen an, inbsesondere werden Zitate nach Position innerhalb der PDF sortiert. Solange im Freitextfeld 8 die Anzahl der Spalten angegeben wird, funktioniert dies auch bei mehrspaltigem Text. 
 
-Das AddOn ist in einem frühen Stadium.
+Die Beschreibung nach verschiedenen Arbeitsphasen bietet einen Überblick über die Funktionen des AddOns.
 
-Ich habe dieses AddOn entwickelt, um mir meine Arbeit zu erleichtern. Beschränkungen gehen darauf zurück.
+* [1. Phase: Lesen einer PDF](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#1-phase-lesen-einer-pdf)
+* [2. Phase: Markierungen als Zitate importieren](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#2-phase-markierungen-als-zitate-importieren)
+* [https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#3-phase-zitate-und-wissenselemente-sortieren-und-bearbeiten](3. Phase: Zitate und Wissenselemente sortieren und bearbeiten)
+* [4. Phase: Zitate als PDF-Markierungen mit Textinhalt oder Bookmarks in die PDF re-exportieren](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#4-phase-zitate-als-pdf-markierungen-mit-textinhalt-oder-bookmarks-in-die-pdf-re-exportieren)
+[5. Phase: Zitate aus einem PDF-Dokument wiederherstellen](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#5-phase-zitate-aus-einem-pdf-dokument-wiederherstellen)
+[https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#6-phase-die-arbeit-an-der-publikation-in-word](6. Phase: Die Arbeit am Dokument in Word)
 
-Dieses AddOn ist nicht mit Projekten in der Citavi Cloud getestet worden.
-
-Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wie GitHub funktioniert, und was ein Pull Request ist.
+Das AddOn ist in einem frühen Stadium. Ich habe dieses AddOn entwickelt, um mir meine Arbeit zu erleichtern. Beschränkungen gehen darauf zurück. Dieses AddOn ist nicht mit Projekten in der Citavi Cloud getestet worden. Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wie GitHub funktioniert, und was ein Pull Request ist.
 
 # Installation
 
@@ -89,4 +92,6 @@ Mehrseitige Wissenselemente führen dazu, dass als Annotation nur die Markierung
 
 ## 6. Phase: Die Arbeit an der Publikation in Word
 
-Das AddOn fügt dem Filtertrichter in der Wissensorganisation einen weiteren Befehl hinzu: "By knowledge item IDs in clipboard" erwartet eine Liste von IDs in der Zwischenablage. Beim Klick auf den Filter zeigt die Wissensorganisation dann genau diese Wissenselemente mit diesen IDs an. Die IDs lassen sich in Word anhand eines [VBA-Makros](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviCopyKnowledgeItemID.bas) ermitteln. Somit kann man schnell von einem Nachweis mit Wissenselement in Word zum Wissenselement in Citavi wechseln, selbst wenn das Word-AddOn den Befehl "Wissenselement in Citavi öffnen" nicht anzeigt. 
+Das AddOn fügt dem Filtertrichter in der Wissensorganisation einen weiteren Befehl hinzu: "By knowledge item IDs in clipboard" erwartet eine Liste von IDs in der Zwischenablage. Beim Klick auf den Filter zeigt die Wissensorganisation dann genau diese Wissenselemente mit diesen IDs an. Die IDs lassen sich in Word anhand eines [VBA-Makros](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviCopyKnowledgeItemID.bas) ermitteln. Somit kann man schnell von einem Nachweis mit Wissenselement in Word zum Wissenselement in Citavi wechseln, selbst wenn das Word-AddOn den Befehl "Wissenselement in Citavi öffnen" nicht anzeigt.
+
+![Wissenselemente in der Wissensorganisation nach ID filtern](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/FilterByID.png)
