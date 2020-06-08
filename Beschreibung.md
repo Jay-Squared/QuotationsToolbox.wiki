@@ -86,3 +86,7 @@ Wenn in der 4. Phase die Wissenselemente als PDF-Markierungen in die PDF exporti
 Zu beachten ist, dass der Textinhalt von PDF-Markierungen keine Formatierung hat. Die Formatierung der Wissenselemente ginge in diesem Fall des Austauschs von Wissenselementen zwischen Projekten oder der Wiederherstellung von Wissenselementen aus der PDF also verloren. 
 
 Mehrseitige Wissenselemente führen dazu, dass als Annotation nur die Markierung auf der ersten Seite des Zitats erscheint, die Teile auf den folgenden Seiten aber als "externe" Annotation, also Unterstreichung in der gleichen Farbe in Citavi angezeigt werden. Über den Befehl "Merge Annotations" im Tool-Menü des Vorschaubereichs lassen sich aber alle Annotationen, welche zusammengehören, wieder innerhalb des Wissenselements vereinigen. 
+
+## 6. Phase: Die Arbeit an der Publikation in Word
+
+Das AddOn fügt dem Filtertrichter in der Wissensorganisation einen weiteren Befehl hinzu: "By knowledge item IDs in clipboard" erwartet eine Liste von IDs in der Zwischenablage. Beim Klick auf den Filter zeigt die Wissensorganisation dann genau diese Wissenselemente mit diesen IDs an. Die IDs lassen sich in Word anhand eines [VBA-Makros](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviCopyKnowledgeItemID.bas) ermitteln. Somit kann man schnell von einem Nachweis mit Wissenselement in Word zum Wissenselement in Citavi wechseln, selbst wenn das Word-AddOn den Befehl "Wissenselement in Citavi öffnen" nicht anzeigt. 
