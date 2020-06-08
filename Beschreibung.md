@@ -6,10 +6,10 @@ Die Beschreibung nach verschiedenen Arbeitsphasen bietet einen Überblick über 
 
 * [1. Phase: Lesen einer PDF](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#1-phase-lesen-einer-pdf)
 * [2. Phase: Markierungen als Zitate importieren](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#2-phase-markierungen-als-zitate-importieren)
-* [https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#3-phase-zitate-und-wissenselemente-sortieren-und-bearbeiten](3. Phase: Zitate und Wissenselemente sortieren und bearbeiten)
+* [3. Phase: Zitate und Wissenselemente sortieren und bearbeiten](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#3-phase-zitate-und-wissenselemente-sortieren-und-bearbeiten)
 * [4. Phase: Zitate als PDF-Markierungen mit Textinhalt oder Bookmarks in die PDF re-exportieren](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#4-phase-zitate-als-pdf-markierungen-mit-textinhalt-oder-bookmarks-in-die-pdf-re-exportieren)
-[5. Phase: Zitate aus einem PDF-Dokument wiederherstellen](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#5-phase-zitate-aus-einem-pdf-dokument-wiederherstellen)
-[https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#6-phase-die-arbeit-an-der-publikation-in-word](6. Phase: Die Arbeit am Dokument in Word)
+* [5. Phase: Zitate aus einem PDF-Dokument wiederherstellen](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#5-phase-zitate-aus-einem-pdf-dokument-wiederherstellen)
+* [6. Phase: Die Arbeit am Dokument in Word](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#6-phase-die-arbeit-an-der-publikation-in-word)
 
 Das AddOn ist in einem frühen Stadium. Ich habe dieses AddOn entwickelt, um mir meine Arbeit zu erleichtern. Beschränkungen gehen darauf zurück. Dieses AddOn ist nicht mit Projekten in der Citavi Cloud getestet worden. Pull Requests werden aber gerne entgegengenommen, sobald ich verstanden habe, wie GitHub funktioniert, und was ein Pull Request ist.
 
