@@ -42,7 +42,9 @@ Ein Klick auf den entsprechenden Befehl öffnet ein Fenster, in welchem die mit 
 
 Das Farbauswahlfenster bietet noch weitere Optionen: 
 
-* "_**Redraw annotations**_" berechnet die Dimension der Markierung neu, indem es versucht, den rechten und linken Rand der Markierung zu begradigen (außer in der ersten und letzten markierten Zeile), Lücken in der Markierung zu schließen, und die Markierung so zu gestalten, dass innerhalb einer Gesamtmarkierung die Einzelmarkierung jeder Textzeile am Ende der Einzelmarkierung der vorherigen Zeile beginnt und am Anfang der nächsten endet. Das ist im Regelfall bei gescannten Dokumenten sinnvoll, weil der Im- und Export von Markierungen durch Citavi sonst dazu führen kann, dass die PDF-Markierungen später in anderen Readern “zerrissen” werden. Dieses Problem besteht unabhängig von der Verwendung des AddOns, dieses bietet nur eine Option an, das Problem zu umgehen.
+### Redraw annotations
+
+Diese Option berechnet die Dimension der Markierung neu, indem es versucht, den rechten und linken Rand der Markierung zu begradigen (außer in der ersten und letzten markierten Zeile), Lücken in der Markierung zu schließen, und die Markierung so zu gestalten, dass innerhalb einer Gesamtmarkierung die Einzelmarkierung jeder Textzeile am Ende der Einzelmarkierung der vorherigen Zeile beginnt und am Anfang der nächsten endet. Das ist im Regelfall bei gescannten Dokumenten sinnvoll, weil der Im- und Export von Markierungen durch Citavi sonst dazu führen kann, dass die PDF-Markierungen später in anderen Readern “zerrissen” werden. Dieses Problem besteht unabhängig von der Verwendung des AddOns, dieses bietet nur eine Option an, das Problem zu umgehen.
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Ohne%20Redraw%20Annotations.png)
 
@@ -52,23 +54,25 @@ Das Farbauswahlfenster bietet noch weitere Optionen:
 
 **_Exportierte Markierung mit Neuberechnung der Annotation_**
 
-* "_**Import empty annotations**_" bedeutet, dass leere Markierungen zu Zitaten umgewandelt werden, deren Text der Text des markierten Wissenselements ist. Das ist bei wörtlichen Zitaten sinnvoll, da man sonst den markierten Text stets als Text der Markierung übernehmen müsste. Einige wenige PDF-Reader, insbesondere [Adobe Acrobat](https://answers.acrobatusers.com/How-I-Copy-selected-text-Highlight-comment-pop-ups-box-Using-Acrobat-8-Reader-9-shared-review-q15510.aspx) (nicht aber Acrobat Reader) können den markierten Text automatisch als Text der Markierung übernehmen. Bei der Verwendung anderer PDF-Reader ist es sinnvoll, den Haken für wörtliche Zitate ausgewählt zu lassen, für die anderen Zitattypen aber nicht. So ist auch das Standardverhalten des AddOns. Zu beachten ist, dass das AddOn vorrangig immer den Text der Markierung imporitert, selbst bei wörtlichen Zitaten und selbst wenn die Option "Import empty annotations" gewählt ist. So kann man etwa die meisten wörtlichen Zitatmarkierungen erst einmal leer lassen, aber bei einzelnen Markierungen schon den Text des zukünftigen Wissenselements in die Markierung schreiben, wenn geringfügige Änderungen am wörtlichen Zitat, etwa für eine Ellipse, etc., vorgenommen werden.
+### Import empty annotations
 
-Der automatische Import, einmal angestoßen, dauert relativ lange. Als Anhaltspunkt dauert der Import von etwa 350 wörtlichen Zitaten aus einem 700-Seiten-Dokument auf einem 2015er Intel Core i5 über eine Minute. Selbst im besten Fall würde der Import Zeit dauern, aber neben der Zeit, welche zum Iterieren über jedes einzelne Element auf jeder Seite der PDF benötigt wird, ist ein weiterer Faktor, dass die beiden Optionen "Import empty annotations" und "Redraw annotionas" jeweils ein eigenständiges Neuberechnen aller Annotationen erzwingt.
+Diese Option bedeutet, dass leere Markierungen zu Zitaten umgewandelt werden, deren Text der Text des markierten Wissenselements ist. Das ist bei wörtlichen Zitaten sinnvoll, da man sonst den markierten Text stets als Text der Markierung übernehmen müsste. Einige wenige PDF-Reader, insbesondere [Adobe Acrobat](https://answers.acrobatusers.com/How-I-Copy-selected-text-Highlight-comment-pop-ups-box-Using-Acrobat-8-Reader-9-shared-review-q15510.aspx) (nicht aber Acrobat Reader) können den markierten Text automatisch als Text der Markierung übernehmen. Bei der Verwendung anderer PDF-Reader ist es sinnvoll, den Haken für wörtliche Zitate ausgewählt zu lassen, für die anderen Zitattypen aber nicht. So ist auch das Standardverhalten des AddOns. Zu beachten ist, dass das AddOn vorrangig immer den Text der Markierung importiert, selbst bei wörtlichen Zitaten und selbst wenn die Option "Import empty annotations" gewählt ist. So kann man etwa die meisten wörtlichen Zitatmarkierungen erst einmal leer lassen, aber bei einzelnen Markierungen schon den Text des zukünftigen Wissenselements in die Markierung schreiben, wenn geringfügige Änderungen am wörtlichen Zitat, etwa für eine Ellipse, etc., vorgenommen werden.
 
-Für die Funktion "Redraw Annotations" sollte ersichtlich sein warum. 
+### Import highlight comment/text as core statement
 
-Für die Funktion "Import Empty Annotations" liegt das an einem Bug in Citavi. Citavi kann von Haus den markierten Text von externen PDF-Markierungen nicht immer sinnvoll erkennen, weil es Zeile für Zeile der Markierung durchgeht, und dabei alle Zeichen, welche irgendwie in die Zeile reinragen, als Text der Zeile übernimmt. Das führt dazu, dass je nach Layout des Textes beim Umwandeln der externen PDF-Markierung in ein Wissenselement ziemlicher Unsinn dabei herauskommt. Dieses AddOn vermeidet das Problem, aber auf eine recht brutale Weise, indem es eine temporäre Markierung erstellt, welche Überlappungen so weit es geht versucht zu vermeiden. In meinen Tests funktioniert für einen links-nach-rechts, einspaltigen Text wesentlich besser als Citavis eigene Umwandlung von externen PDF-Markierungen, aber es ist auch rechenintensiver.
+Wenn ein Highlight Text enthält (ein PDF-Highlight kann Text enthalten, welcher vom markierten Text verschieden ist), so wird dieser Text, wenn die Option angewählt ist, als Kernaussage importiert, wohingegen der Haupttext des Wissenselements aus dem markierten Text besteht. So lassen sich bereits beim Lesen im Tablet die Kernaussagen bilden.
+
+### Performanz
+
+Der automatische Import, einmal angestoßen, dauert relativ lange. Als Anhaltspunkt dauert der Import von etwa 350 wörtlichen Zitaten aus einem 700-Seiten-Dokument auf einem 2015er Intel Core i5 über eine Minute. Selbst im besten Fall würde der Import Zeit dauern, aber neben der Zeit, welche zum Iterieren über jedes einzelne Element auf jeder Seite der PDF benötigt wird, ist ein weiterer Faktor, dass die beiden Optionen "Import empty annotations" und "Redraw annotions" jeweils ein eigenständiges Neuberechnen aller Annotationen erzwingen.
+
+Für die Option "Redraw Annotations" sollte ersichtlich sein warum. 
+
+Für die Option "Import Empty Annotations" liegt das an einem Bug in Citavi. Citavi kann von Haus den markierten Text von externen PDF-Markierungen nicht immer sinnvoll erkennen, weil es Zeile für Zeile der Markierung durchgeht, und dabei alle Zeichen, welche irgendwie in die Zeile reinragen, als Text der Zeile übernimmt. Das führt dazu, dass je nach Layout des Textes beim Umwandeln der externen PDF-Markierung in ein Wissenselement ziemlicher Unsinn dabei herauskommt. Dieses AddOn vermeidet das Problem, aber auf eine recht brutale Weise, indem es eine temporäre Markierung erstellt, welche Überlappungen so weit es geht versucht zu vermeiden. In meinen Tests funktioniert für einen links-nach-rechts, einspaltigen Text wesentlich besser als Citavis eigene Umwandlung von externen PDF-Markierungen, aber es ist auch rechenintensiver.
 
 ![](https://github.com/Jay-Squared/QuotationsToolbox/blob/assets/Texterkennung.png)
 
 _**Beispiel der fehlerhaften Umwandlung von externen PDF-Markierungen bei Nutzung der Citavi-internen Umwandlungsfunktion (oberes Wissenselement) und bei Nutzung des AddOns (unteres Wissenselement)**_
-
-* "_**Redraw annotations**_"
-
-* "_**Import highlight comment/text as core statement**_"
-
-Wenn ein Highlight Text enthält (ein PDF-Highlight kann Text enthalten, welcher vom markierten Text verschieden ist), so wird dieser Text, wenn die Option angewählt ist, als Kernaussage importiert, wohingegen der Haupttext des Wissenselements aus dem markierten Text besteht. So lassen sich bereits beim Lesen im Tablet die Kernaussagen bilden.
 
 ## 3. Phase: Zitate und Wissenselemente sortieren und bearbeiten
 
